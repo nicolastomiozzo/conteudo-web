@@ -1,0 +1,71 @@
+#ex1{
+    width:200px;
+    height:100px;
+    border:3px green solid;
+}
+
+#ex2{
+    width:150px;
+    height:150px;
+    background-color: blue;
+}
+
+.ex3{
+    color:red;
+    font-size:20px;
+    font-family:arial;
+}
+
+h1{
+    text-align:center;
+    color: purple;
+}
+
+.ex5{
+    background-color: #eeeeee;
+    padding: 25px;
+}
+
+#ex6a{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    margin-bottom: 30px;
+}
+
+#ex6b{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+}
+
+#ex7{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius: 100px;
+}
+
+#caixa-destaque{
+    width: 500px;
+    height: 50px;
+    border: 2px dashed cyan; 
+
+}
+
+
+
+.texto-importante{
+     font-weight: bold;
+}
+
+#ex10{
+    text-decoration: none;
+    color: red;
+transition-duration:1s;
+}
+
+#ex10:hover{
+    color:lime;
+    transform:rotate(270deg);
+}
